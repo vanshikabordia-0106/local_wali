@@ -8,7 +8,7 @@ import datetime
 from collections import deque
 GObject.threads_init()
 Gst.init(None)
-
+#sajhkjhdjk
 class GstreamerVideoCapture:
     def __init__(self, uri):
         self.uri = uri

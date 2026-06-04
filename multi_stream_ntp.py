@@ -58,7 +58,7 @@ gi.require_version("Gst",          "1.0")
 gi.require_version("GstRtspServer","1.0")
 gi.require_version("GstRtp",       "1.0")
 from gi.repository import Gst, GstRtspServer, GstRtp, GObject, GLib
-
+#jhfvkhkrhv
 # ---------------------------------------------------------------------------
 # One-time GStreamer init (must happen before any pipeline is created)
 # ---------------------------------------------------------------------------
