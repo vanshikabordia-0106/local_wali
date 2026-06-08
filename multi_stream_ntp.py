@@ -44,7 +44,7 @@ VLC URLs (after running the script)
     Raw stream   : rtsp://192.168.3.225:<raw_port><stream_uri>
     Annotated    : rtsp://192.168.3.225:<annotated_port><annotated_uri>
 """
-
+#fjfjfdsfjs
 import gi
 import cv2
 import threading
